@@ -1,0 +1,67 @@
+COMMAND FILE:
+  CFX Post Version = 25.2
+END
+STREAMLINE:Streamlines_inlet
+  Colour Map = Default Colour Map
+  Colour Mode = Variable
+  Colour Scale = Linear
+  Colour Variable = Velocity
+  Colour Variable Boundary Values = Hybrid
+  Domain List = fluid_upstream, fluid_channels, fluid_downstream
+  Lighting = On
+  Line Width = 2
+  Location List = inlet
+  Maximum Number of Items = 120
+  Range = Local
+  Reduction or Max Number = Max Number
+  Seed Point Type = Equally Spaced Samples
+  Streamline Direction = Forward
+  Streamline Type = 3D Streamline
+  Variable = Velocity
+  Visibility = On
+END
+CONTOUR:Finstack_grey
+  Apply Instancing Transform = On
+  Colour Map = Default Colour Map
+  Colour Scale = Linear
+  Colour Variable = Temperature
+  Colour Variable Boundary Values = Hybrid
+  Constant Contour Colour = Off
+  Contour Range = Local
+  Domain List = solid_finstack
+  Lighting = On
+  Location List = fluid_solid_interface, fluid_solid_interface.1 shadow, fluid_solid_interface.2, interior solid_finstack solid_heatpipe, wall_solid_external contact_region_2 src, wall_solid_external solid_finstack
+  Number of Contours = 21
+  Visibility = Off
+END
+CONTOUR:Finstack_grey
+  Visibility = On
+END
+VIEW:View 1
+  Camera Mode = User Specified
+  CAMERA:
+    Option = Pivot Point and Quaternion
+    Pivot Point = 0.100000, 0.055000, 0.009000
+    Scale = 20.5128
+    Pan = 0, 0
+    Rotation Quaternion = -0.463525, 0.157655, 0.280772, 0.825504
+  END
+END
+HARDCOPY:
+  Antialiasing = On
+  Hardcopy Filename = C:\Users\angad\College\AI Office\Obsidian\PROJECTS\Project Repos\Mack book heat sink analysis\_captures\post\post_15_streamlines_inlet.png
+  Hardcopy Format = png
+  Hardcopy Tolerance = 0.0001
+  Image Height = 1080
+  Image Scale = 100
+  Image Width = 1920
+  Use Screen Size = Off
+  White Background = On
+END
+>print
+STREAMLINE:Streamlines_inlet
+  Visibility = Off
+END
+CONTOUR:Finstack_grey
+  Visibility = Off
+END

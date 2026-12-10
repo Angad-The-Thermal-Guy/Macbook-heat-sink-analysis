@@ -1,0 +1,67 @@
+# Fluent 2025 R2 case settings as run (half model, steady conjugate heat transfer).
+# These are the settings I entered in the Fluent GUI; there is no replay script.
+general:
+  solver: pressure-based
+  time: steady
+  velocity_formulation: absolute
+  gravity: off                 # Gr/Re^2 << 1: forced convection dominates
+  precision: single            # double-precision check is an open item
+models:
+  energy: on
+  viscous: laminar             # Re ~ 470 in the 0.9 mm gaps
+  radiation: off               # < 80 C, enclosed duct
+materials:
+  air: {source: fluent_default, rho: 1.225, cp: 1006.43, k: 0.0242, mu: 1.7894e-5}
+  copper: {rho: 8978, cp: 381, k: 387.6}                     # cold plate
+  heat_pipe_effective: {rho: 8978, cp: 381, k: 15000}        # isotropic effective conductivity
+  aluminium: {rho: 2719, cp: 871, k: 202.4}                  # fin stack
+  silicon: {rho: 2330, cp: 712, k: 148}                      # die
+  substrate_orthotropic: {rho: 1900, cp: 1100, k_x: 20, k_y: 20, k_z: 0.6}
+  dram_package: {rho: 2000, cp: 900, k: 3.0}
+cell_zones:
+  fluid_upstream: {type: fluid, material: air}
+  fluid_channels: {type: fluid, material: air}
+  fluid_downstream: {type: fluid, material: air}
+  solid_soc_die: {type: solid, material: silicon, energy_source_W_m3: 7.44e7}   # 20 W / 2.688e-7 m3
+  solid_heatpipe: {type: solid, material: heat_pipe_effective}
+  solid_coldplate: {type: solid, material: copper}
+  solid_finstack: {type: solid, material: aluminium}
+  solid_substrate: {type: solid, material: substrate_orthotropic}
+  solid_dram: {type: solid, material: dram_package}
+boundary_conditions:
+  inlet: {type: velocity-inlet, velocity_m_s: 3.0, T_K: 308.15}
+  outlet: {type: pressure-outlet, gauge_Pa: 0, backflow_T_K: 308.15, prevent_reverse_flow: true}
+  symmetry: {type: symmetry}
+  wall_duct: {type: wall, thermal: heat-flux, q_W_m2: 0, shear: no-slip}
+  wall_solid_external: {type: wall, thermal: heat-flux, q_W_m2: 0}
+  fluid_solid_interface: {type: coupled wall pair}
+  die_to_coldplate: {type: coupled wall pair, shell: {thickness_m: 5.0e-5, k: 5.0}}   # thermal paste
+  other_solid_solid: {type: coupled, zero thickness}
+methods:
+  coupling: Coupled
+  gradient: Least Squares Cell Based
+  pressure: Second Order
+  momentum: Second Order Upwind
+  energy: Second Order Upwind
+  warped_face_gradient_correction: on
+  high_order_term_relaxation: on
+controls:
+  flow_courant_number: 50
+  explicit_relaxation: {momentum: 0.5, pressure: 0.5}
+  energy_urf: 1.0
+run_strategy:
+  - "Hybrid initialisation; patch all zones to 308.15 K"
+  - "Stage 1: Solution > Controls > Equations: Flow on, Energy off (~208 iterations)"
+  - "Stage 2: Energy on, until heat balance < 1 % of 20 W and T_die,max steady"
+convergence_evidence:
+  mass_imbalance_fraction: 2.9e-5          # 5.73e-8 / 1.9845e-3 kg/s
+  heat_imbalance_fraction: 5.0e-3          # 0.101 W / 20 W
+  dp_steady: "15.05 Pa from iteration ~15 onward"
+  scaled_continuity: "plateau ~2e-2 (normalised against a well-initialised field)"
+reports:
+  t_die_max: {type: volume, max, zone: solid_soc_die, field: temperature}
+  t_out: {type: surface, mass-weighted average, zone: outlet, field: temperature}
+  t_finbase: {type: surface, area-weighted average, zone: fin-base / heat-pipe interface}
+  del_p: {expression: "{p_in} - {p_out}", note: "p_in, p_out = SEPARATE area-weighted averages; one average over both faces gives (p_in+p_out)/2 = 15.07 Pa (the original mistake)"}
+  heat_balance: {type: flux, total heat transfer rate, zones: all boundaries}
+  mass_flow: {type: flux, mass flow rate, zones: [inlet, outlet]}

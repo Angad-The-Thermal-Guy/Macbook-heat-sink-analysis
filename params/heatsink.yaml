@@ -1,0 +1,42 @@
+# Single source of truth for the MacBook Pro-style cooler geometry.
+# Units: mm. Coordinates: X across the laptop, Y toward the hinge (air flow
+# direction), Z up. The full design is symmetric about the YZ plane (x = 0).
+
+package:
+  substrate:   {size: [60.0, 40.0, 1.0],  center: [0.0, 0.0, 0.5]}    # organic package substrate
+  soc_die:     {size: [28.0, 24.0, 0.8],  center: [0.0, 0.0, 1.4]}    # heat source
+  dram:        {size: [10.0, 16.0, 0.8],  centers: [[-22.0, 0.0, 1.4], [22.0, 0.0, 1.4]]}  # memory packages
+  cold_plate:  {size: [64.0, 44.0, 1.2],  center: [0.0, 0.0, 2.4]}    # copper spreader, top at z = 3.0
+
+heat_pipe:
+  # Centreline in the plane z = pipe.z_center, a polyline with every corner
+  # rounded at bend_radius (an "omega" shape: fin stack -> over the die -> fin stack).
+  z_center: 4.0
+  bend_radius: 15.0
+  thickness: 2.0            # flattened pipe, z 3..5
+  # Design steps (see docs/02_geometry_and_evolution.md)
+  S0_two_pipes:
+    width: 8.0
+    paths:
+      A: [[-130, 60], [-55, 60], [-22, 5], [22, 5], [55, 60], [130, 60]]
+      B: [[-130, 50], [-60, 50], [-28, -5], [28, -5], [60, 50], [130, 50]]
+  S1_single:
+    width: 8.0
+    path: [[-130, 55], [-55, 55], [-22, 0], [22, 0], [55, 55], [130, 55]]
+  S2_single_wide:           # released geometry
+    width: 12.0
+    path: [[-130, 55], [-55, 55], [-22, 0], [22, 0], [55, 55], [130, 55]]
+
+fin_stack:
+  # Right stack (x > 0). The left stack is its mirror about x = 0.
+  base:        {x: [70.0, 130.0], y: [45.0, 65.0], z: [5.0, 5.4]}
+  fin_t: 0.3                # fin thickness
+  fin_pitch: 1.2            # gap = 0.9
+  fin_n: 50
+  fin_height_z: [5.4, 14.0] # fins touch the lid at z = 14
+  first_fin_center_x: 71.05 # mirrored pattern: 129.85 - 1.2 k, k = 0..49
+
+cfd_domain:                 # half model, x >= 0
+  symmetry_plane_x: 0.0
+  air_box: {x: [70.0, 130.0], y: [30.0, 80.0], z: [5.0, 14.0]}
+  split_planes_y: [45.0, 65.0]   # -> upstream, 50 fin-gap channels, downstream

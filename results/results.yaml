@@ -1,0 +1,35 @@
+# Converged Fluent 2025 R2 results, half model (symmetry at x = 0). Reported by Angad
+# from the Fluent report definitions on 2026-12-10. Units SI.
+cfd:
+  Q_W: 20.0
+  T_in_K: 308.15
+  T_die_max_K: 333.90897
+  T_die_avg_K: 332.4931
+  T_out_K: 318.26392          # mass-weighted average at the outlet
+  T_finbase_K: 323.58435      # area-weighted average, fin-base face at the heat-pipe interface
+  dp_Pa: 30.1335              # areaAve(Pressure)@inlet - areaAve(Pressure)@outlet (CFD-Post Function Calculator)
+  p_inlet_Pa: 30.1335         # areaAve(Pressure)@inlet, gauge
+  p_outlet_Pa: -3.49778e-05   # areaAve(Pressure)@outlet, gauge (pressure-outlet at 0 Pa)
+  dp_report_Pa: 15.066729     # Fluent del_p report as first set up: ONE area average over inlet + outlet together
+                              # = (30.13 + 0) / 2. Not a pressure drop; kept for the record.
+  dp_note: "Pressure drop 30.1 Pa matches the developing-flow hand estimate (30.3 Pa) within 1 %; an earlier report read 15.1 Pa because it averaged inlet and outlet together."
+  heat_balance_W: -0.10077112 # net total heat transfer rate, all boundaries incl. source
+  mdot_kg_s: 0.0019845003     # inlet
+  mdot_outlet_kg_s: -0.0019845576
+  mass_imbalance_kg_s: -5.7276338e-08
+  R_th_K_W: 1.2879485         # (T_die_max - T_in) / Q
+solver:
+  precision: single
+  air_properties: fluent_default   # rho 1.225, cp 1006.43, k 0.0242, mu 1.7894e-5
+  run_strategy: "flow only (~208 it) -> energy (+flow) to convergence"
+mesh:
+  method: "hex sweep (fin stack + 50 channels), patch-conforming tets elsewhere, pyramids at the interface"
+  elements: 3050163           # Meshing statistics (hex 912240 in fins + channels)
+  nodes: 1316500
+status:
+  converged: true
+  resolved:
+    - "dp: del_p report averaged inlet+outlet (15.07 Pa); true inlet-outlet difference is 30.13 Pa, 0.6 % below the hand estimate"
+  open_items:
+    - "mesh independence (6 -> 9 -> 12 cells per gap, GCI) not yet run"
+    - "single precision; double-precision check not run"

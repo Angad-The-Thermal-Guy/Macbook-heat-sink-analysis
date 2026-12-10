@@ -1,0 +1,378 @@
+{
+  "tolerance_relative": 1e-06,
+  "stages": {
+    "S0": {
+      "bodies": 9,
+      "bodies_solidcraft": 9,
+      "volume_mm3": 22278.043867775512,
+      "volume_solidcraft_mm3": 22278.04386661972,
+      "rel_error": 5.1880369295009454e-11,
+      "per_body": {}
+    },
+    "S1": {
+      "bodies": 8,
+      "bodies_solidcraft": 8,
+      "volume_mm3": 17479.97662089999,
+      "volume_solidcraft_mm3": 17479.97662032199,
+      "rel_error": 3.306631624552351e-11,
+      "per_body": {}
+    },
+    "S2": {
+      "bodies": 8,
+      "bodies_solidcraft": 8,
+      "volume_mm3": 20009.26226769947,
+      "volume_solidcraft_mm3": 20009.26226673614,
+      "rel_error": 4.814417939644545e-11,
+      "per_body": {
+        "Substrate": {
+          "cadquery": 2400.0,
+          "solidcraft": 2400.0,
+          "rel_error": 0.0
+        },
+        "SoC_Die": {
+          "cadquery": 537.5999999999999,
+          "solidcraft": 537.6,
+          "rel_error": 2.1147105230955362e-16
+        },
+        "DRAM_L": {
+          "cadquery": 127.99999999999997,
+          "solidcraft": 128.0,
+          "rel_error": 2.220446049250313e-16
+        },
+        "DRAM_R": {
+          "cadquery": 127.99999999999997,
+          "solidcraft": 128.0,
+          "rel_error": 2.220446049250313e-16
+        },
+        "ColdPlate": {
+          "cadquery": 3379.2,
+          "solidcraft": 3379.2,
+          "rel_error": 0.0
+        },
+        "FinStack_R": {
+          "cadquery": 3060.0000000000864,
+          "solidcraft": 3060.0,
+          "rel_error": 2.823594662366934e-14
+        },
+        "FinStack_L": {
+          "cadquery": 3060.0000000000864,
+          "solidcraft": 3060.0,
+          "rel_error": 2.823594662366934e-14
+        },
+        "HeatPipe": {
+          "cadquery": 7316.462267699295,
+          "solidcraft": 7316.46226673614,
+          "rel_error": 1.3164215901945636e-10
+        }
+      }
+    },
+    "S3": {
+      "bodies": 7,
+      "bodies_solidcraft": 7,
+      "volume_mm3": 33944.63113384959,
+      "volume_solidcraft_mm3": 33944.631133368,
+      "rel_error": 1.4187467721567885e-11,
+      "per_body": {}
+    },
+    "S4": {
+      "bodies": 58,
+      "bodies_solidcraft": 58,
+      "volume_mm3": 33944.63113384964,
+      "volume_solidcraft_mm3": 33944.63113336796,
+      "rel_error": 1.419003989538317e-11,
+      "per_body": {
+        "Substrate": {
+          "cadquery": 1200.0,
+          "solidcraft": 1200.0,
+          "rel_error": 0.0
+        },
+        "SoC_Die": {
+          "cadquery": 268.8,
+          "solidcraft": 268.8,
+          "rel_error": 0.0
+        },
+        "ColdPlate": {
+          "cadquery": 1689.6,
+          "solidcraft": 1689.6,
+          "rel_error": 0.0
+        },
+        "HeatPipe": {
+          "cadquery": 3658.2311338496493,
+          "solidcraft": 3658.2311333679813,
+          "rel_error": 1.3166689630902032e-10
+        },
+        "DRAM_R": {
+          "cadquery": 127.99999999999997,
+          "solidcraft": 128.0,
+          "rel_error": 2.220446049250313e-16
+        },
+        "FinStack_R": {
+          "cadquery": 3060.0000000000864,
+          "solidcraft": 3060.0,
+          "rel_error": 2.823594662366934e-14
+        },
+        "Fluid_Upstream": {
+          "cadquery": 8100.0,
+          "solidcraft": 8100.0,
+          "rel_error": 0.0
+        },
+        "Fluid_Downstream": {
+          "cadquery": 8100.0,
+          "solidcraft": 8100.0,
+          "rel_error": 0.0
+        },
+        "Fluid_Channel_01": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_02": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_03": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_04": {
+          "cadquery": 154.80000000000095,
+          "solidcraft": 154.8,
+          "rel_error": 6.058891545241164e-15
+        },
+        "Fluid_Channel_05": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_06": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_07": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_08": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_09": {
+          "cadquery": 154.80000000000095,
+          "solidcraft": 154.8,
+          "rel_error": 6.058891545241164e-15
+        },
+        "Fluid_Channel_10": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_11": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_12": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_13": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_14": {
+          "cadquery": 154.80000000000095,
+          "solidcraft": 154.8,
+          "rel_error": 6.058891545241164e-15
+        },
+        "Fluid_Channel_15": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_16": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_17": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_18": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_19": {
+          "cadquery": 154.80000000000095,
+          "solidcraft": 154.8,
+          "rel_error": 6.058891545241164e-15
+        },
+        "Fluid_Channel_20": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_21": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_22": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_23": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_24": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_25": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_26": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_27": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_28": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_29": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_30": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_31": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_32": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_33": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_34": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_35": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_36": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_37": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_38": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_39": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_40": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_41": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_42": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_43": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_44": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_45": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_46": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_47": {
+          "cadquery": 154.79999999999853,
+          "solidcraft": 154.8,
+          "rel_error": 9.547344253107288e-15
+        },
+        "Fluid_Channel_48": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        },
+        "Fluid_Channel_49": {
+          "cadquery": 154.80000000000095,
+          "solidcraft": 154.8,
+          "rel_error": 6.058891545241164e-15
+        },
+        "Fluid_Channel_50": {
+          "cadquery": 154.7999999999961,
+          "solidcraft": 154.8,
+          "rel_error": 2.5337182825553958e-14
+        }
+      }
+    }
+  },
+  "worst_rel_error": 1.3166689630902032e-10
+}

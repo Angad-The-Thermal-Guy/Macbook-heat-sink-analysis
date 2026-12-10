@@ -1,0 +1,64 @@
+Nodes: 1316500
+Elements: 3050163
+OrthogonalQuality unavailable: 'type' object has no attribute 'OrthogonalQuality'
+Skewness unavailable: float argument required
+AspectRatio unavailable: float argument required
+ElementQuality unavailable: float argument required
+body MacBook heat sink - CFD half model elements    32779  nodes     8375
+body MacBook heat sink - CFD half model elements     8678  nodes     2326
+body MacBook heat sink - CFD half model elements     4393  nodes     1208
+body MacBook heat sink - CFD half model elements    63247  nodes    14756
+body MacBook heat sink - CFD half model elements   272640  nodes   411353
+body MacBook heat sink - CFD half model elements   311768  nodes    66744
+body MacBook heat sink - CFD half model elements   907723  nodes   172773
+body MacBook heat sink - CFD half model elements   809335  nodes   156171
+body MacBook heat sink - CFD half model elements    12600  nodes    15293
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    11400  nodes    14268
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646
+body MacBook heat sink - CFD half model elements    13680  nodes    16646

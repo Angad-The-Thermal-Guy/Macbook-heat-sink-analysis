@@ -1,0 +1,30 @@
+# Every number that is not a geometric fact. ASSUMED = my engineering choice, not public data.
+heat_load:
+  Q_full_W: 40.0          # ASSUMED: representative sustained SoC load for a 14-inch Pro-class laptop
+  Q_half_W: 20.0          # half model (symmetry about x = 0)
+air_inlet:
+  T_in_K: 308.15          # ASSUMED: 35 C air inside the chassis
+  V_in_m_s: 3.0           # ASSUMED: one blower stream, ~3.6 CFM at the fin-stack face
+air_properties_used_in_cfd:   # Fluent default "air" (what the run actually used, confirmed by the inlet mass flow)
+  rho: 1.225
+  cp: 1006.43
+  k: 0.0242
+  mu: 1.7894e-5
+air_properties_35C:           # for reference / future runs
+  rho: 1.145
+  cp: 1007.0
+  k: 0.0268
+  mu: 1.895e-5
+materials:                    # k in W/m.K
+  copper_k: 387.6             # cold plate (Fluent database)
+  heat_pipe_k_eff: 15000.0    # ASSUMED effective conductivity of the vapour core (typical 1e4 - 5e4)
+  aluminium_k: 202.4          # fin stack (Fluent database)
+  silicon_k: 148.0
+  substrate_k_inplane: 20.0   # ASSUMED orthotropic organic substrate with copper planes
+  substrate_k_through: 0.6
+  dram_k: 3.0                 # ASSUMED
+interface:
+  tim_thickness_m: 5.0e-5     # ASSUMED thermal paste, die -> cold plate
+  tim_k: 5.0
+limits:
+  T_die_limit_C: 100.0        # ASSUMED design limit for the power-limit estimate

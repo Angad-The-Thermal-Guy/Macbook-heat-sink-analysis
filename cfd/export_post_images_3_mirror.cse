@@ -1,0 +1,37 @@
+COMMAND FILE:
+  CFX Post Version = 25.2
+END
+INSTANCE TRANSFORM:Mirror_x0
+  Apply Reflection = On
+  Apply Rotation = Off
+  Apply Translation = Off
+  Number of Graphical Instances = 1
+  Reflection Option = YZ Plane
+  X = 0.0 [m]
+END
+CONTOUR:T_global
+  Instancing Transform = /INSTANCE TRANSFORM:Mirror_x0
+  Visibility = On
+END
+VIEW:View 1
+  Camera Mode = User Specified
+  CAMERA:
+    Option = Pivot Point and Quaternion
+    Pivot Point = 0.000000, 0.029000, 0.007000
+    Scale = 5.4945
+    Pan = 0, 0
+    Rotation Quaternion = -0.463525, 0.157655, 0.280772, 0.825504
+  END
+END
+HARDCOPY:
+  Antialiasing = On
+  Hardcopy Filename = C:\Users\angad\College\AI Office\Obsidian\PROJECTS\Project Repos\Mack book heat sink analysis\_captures\post\post_16_T_global_mirrored_full_cooler.png
+  Hardcopy Format = png
+  Hardcopy Tolerance = 0.0001
+  Image Height = 1080
+  Image Scale = 100
+  Image Width = 1920
+  Use Screen Size = Off
+  White Background = On
+END
+>print

@@ -1,0 +1,21 @@
+# Ansys / Fluent outputs
+*.cas
+*.cas.h5
+*.dat
+*.dat.h5
+*.msh
+*.msh.h5
+*.trn
+*.res
+*.wbpj
+*_files/
+*.cst
+# working folders and CAD locks
+_captures/
+*.lock
+*.bak
+.~*
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
